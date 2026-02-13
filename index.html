@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Coti 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Poppins:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+background:black;
+color:white;
+font-family:'Poppins', sans-serif;
+overflow-x:hidden;
+}
+
+/* SECCIONES */
+
+.seccion{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+padding:80px 20px;
+}
+
+/* HERO */
+
+.hero{
+background:
+radial-gradient(circle at center, rgba(255,0,90,0.25), transparent 70%),
+linear-gradient(180deg,#0a0a0a,#000);
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.5);
+}
+
+.coti{
+font-family:'Playfair Display', serif;
+font-size:6rem;
+font-style:italic;
+z-index:2;
+text-shadow:0 0 25px rgba(255,100,150,0.6);
+}
+
+/* BOTON */
+
+.boton{
+margin-top:40px;
+padding:16px 44px;
+border:none;
+border-radius:40px;
+background:#ff4d6d;
+color:white;
+font-size:1.2rem;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 0 20px rgba(255,0,90,0.6);
+}
+
+.boton:hover{transform:scale(1.1);}
+
+/* FOTOS */
+
+.foto-container{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+margin-top:40px;
+}
+
+.foto{
+width:220px;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 0 25px rgba(255,0,90,0.5);
+transition:0.4s;
+}
+
+.foto:hover{
+transform:scale(1.1);
+}
+
+/* RECORRIDO */
+
+#oney{
+background:linear-gradient(180deg,#000,#0a0a0a);
+}
+
+.recorrido{
+display:flex;
+flex-direction:column;
+gap:60px;
+max-width:900px;
+margin-top:40px;
+}
+
+.recorrido p{
+font-size:1.3rem;
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+justify-content:center;
+gap:15px;
+line-height:1.8;
+}
+
+.mini-img{
+width:130px;
+border-radius:18px;
+box-shadow:0 0 25px rgba(255,0,90,0.5);
+transition:0.4s;
+}
+
+.mini-img:hover{
+transform:scale(1.1);
+}
+
+/* CARTA */
+
+.carta-box{
+background:rgba(255,255,255,0.05);
+border:2px solid rgba(255,100,150,0.6);
+padding:30px;
+border-radius:20px;
+max-width:700px;
+box-shadow:0 0 25px rgba(255,0,90,0.4);
+}
+
+.carta-box p{
+font-style:italic;
+line-height:1.6;
+font-size:1rem;
+text-align:left;
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+padding:60px;
+opacity:0.7;
+font-style:italic;
+}
+
+/* CORAZONES */
+
+.corazon{
+position:fixed;
+color:#ff4d6d;
+animation:flotar 6s linear infinite;
+}
+
+@keyframes flotar{
+0%{transform:translateY(100vh);opacity:1;}
+100%{transform:translateY(-10vh);opacity:0;}
+}
+
+/* 📱 RESPONSIVE */
+
+@media (max-width:600px){
+
+.seccion{
+padding:60px 15px;
+}
+
+.coti{
+font-size:3.5rem;
+}
+
+.foto-container{
+flex-direction:column;
+align-items:center;
+}
+
+.foto{
+width:85%;
+height:auto;
+}
+
+.recorrido{
+gap:50px;
+}
+
+.recorrido p{
+flex-direction:column;
+font-size:1.05rem;
+}
+
+.mini-img{
+width:80%;
+max-width:250px;
+}
+
+.carta-box{
+padding:20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="seccion hero">
+<div class="overlay"></div>
+<div class="coti">Coti</div>
+<button class="boton" onclick="document.getElementById('fotos').scrollIntoView({behavior:'smooth'})">Te amo 🤍</button>
+</section>
+
+<section class="seccion" id="fotos">
+<h1>ehh nine</h1>
+
+<div class="foto-container">
+<img src="foto1.png" class="foto">
+<img src="foto2.png" class="foto">
+<img src="foto3.png" class="foto">
+</div>
+
+<button class="boton" onclick="document.getElementById('oney').scrollIntoView({behavior:'smooth'})">seguir 🤍</button>
+</section>
+
+<section class="seccion" id="oney">
+
+<div class="recorrido">
+
+<p>
+T invito unos 
+<img src="Mates_con_miel.png" class="mini-img">
+</p>
+
+<p>
+Mientras te explico q como vos 
+<img src="no_existen_dos.png" class="mini-img">
+</p>
+
+<p>
+Y espero que entiendas que yo 
+<img src="quiero_amarte.png" class="mini-img">
+como nunca te han amado.
+</p>
+
+<p>
+Y 
+<img src="capaz_manana.png" class="mini-img">
+vos sientas el mismo 
+<img src="amor.png" class="mini-img">
+que yo siento por vos.
+</p>
+
+<p>
+Y se que a veces te sentís 
+<img src="casi_sola.png" class="mini-img">
+y yo cuando te conocí 
+<img src="no_estaba_tan_mal.png" class="mini-img">
+</p>
+
+<p>
+Solo quiero tener un 
+<img src="antes_de_noviembre.png" class="mini-img">
+y un 
+<img src="despues_de_noviembre.png" class="mini-img">
+solo con vos 🤍
+</p>
+
+</div>
+
+<button class="boton" onclick="document.getElementById('carta').scrollIntoView({behavior:'smooth'})">leer 🤍</button>
+</section>
+
+<section class="seccion" id="carta">
+
+<div class="carta-box">
+<p>
+Coti,
+
+Queria q recibas algo mio. Todavía no somos nada definido y no sé qué tan lejos vamos a llegar, pero igual quería que tengas algo mío jeje.
+
+Quería guardarte este pedacito de tiempo que compartimos, porque aunque no tenga nombre todavía, para mí significa algo.
+
+Sea lo que sea que llegue a ser esto, gracias por estos momentos, te amo mucho y espero q nos podamos ver en el coso del oney, 
+
+feliz 14 te amo mucho 🤍
+</p>
+</div>
+
+</section>
+
+<script>
+setInterval(()=>{
+const c=document.createElement('div');
+c.className='corazon';
+c.innerHTML='❤';
+c.style.left=Math.random()*100+'vw';
+c.style.fontSize=(Math.random()*20+10)+'px';
+document.body.appendChild(c);
+setTimeout(()=>c.remove(),6000);
+},300);
+</script>
+
+<footer class="footer">
+de axel para coti 🤍
+</footer>
+
+</body>
+</html>
